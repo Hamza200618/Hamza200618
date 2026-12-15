@@ -3,7 +3,7 @@
 <!-- ========================================================= -->
 
 <p align="center">
-  <img src="assets/image.png" alt="Syed Hamza Kamal Banner" width="100%">
+  <img src="assets/img.jpeg" alt="Syed Hamza Kamal Banner" width="100%">
 </p>
 
 <p align="center">
