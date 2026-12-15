@@ -34,7 +34,7 @@
 
 # 👋 Welcome
 
-I'm **Syed Hamza Kamal**, an **AI & Full-Stack Developer** and **Co-Founder of NexusAI**, passionate about designing intelligent software that solves real-world problems through Artificial Intelligence, Machine Learning, and modern software engineering.
+I'm **Syed Hamza Kamal**, an **AI & Full-Stack Developer** and **Project Coordinator & Freelancer @ DevlgniteStudio**, passionate about designing intelligent software that solves real-world problems through Artificial Intelligence, Machine Learning, and modern software engineering.
 
 I specialize in building AI-powered web applications that combine scalable backend systems, intuitive user experiences, and intelligent automation. My work focuses on transforming complex ideas into practical digital solutions that people can genuinely benefit from.
 
@@ -47,7 +47,7 @@ Whether it's an AI-powered study platform, an intelligent chatbot, a CRM system,
 ```yaml
 Name:                Syed Hamza Kamal
 Role:                AI & Full-Stack Developer
-Company:             Co-Founder @ NexusAI
+Company:             Project Coordinator & Freelancer @ DevlgniteStudio
 Location:            Karachi, Pakistan
 
 Education:
